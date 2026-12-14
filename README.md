@@ -56,3 +56,9 @@ Renewal advances the stored renewal date by calendar months and clamps to the la
 With Chrome installed, install playwright in the virtual environment and run `.venv/bin/python tests/browser.py` from the project root against a fresh **disposable seeded database** with both servers running. The script captures screenshots and writes test records. BASE_URL overrides the frontend URL.
 
 This local demonstration has no authentication, automated payments or reminder delivery. Subscription status is maintained explicitly. Dashboard aggregation reads inventory into memory and is intended for a small internal dataset.
+
+## Hosted demo
+
+[Open the Vercel demo](https://payassured-it-management.vercel.app/). The demo is public and editable. Use fictional records only.
+
+Vercel runs the root app.py entry point, which serves the frontend and mounts the Flask API under /api. Production uses a separate Neon PostgreSQL database configured through DATABASE_URL. Apply the schema and seed once when provisioning a new database.
