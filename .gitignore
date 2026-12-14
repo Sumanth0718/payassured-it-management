@@ -1,0 +1,9 @@
+.venv/
+.env
+.pgdata/
+__pycache__/
+node_modules/
+*.log
+
+.DS_Store
+Start.command
